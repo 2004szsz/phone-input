@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>发到电脑</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>发到电脑</h1>
+      <p id="status" class="status off">未连接</p>
+    </header>
+
+    <section class="card">
+      <label for="text">文字</label>
+      <textarea id="text" rows="6" placeholder="写好后点发送…"></textarea>
+      <div class="btn-row">
+        <button id="sendText" type="button" disabled>发送文字</button>
+        <button id="clearText" type="button" class="btn-secondary">清空文字</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <label for="image">图片</label>
+      <input id="image" type="file" accept="image/*" />
+      <button id="sendImage" type="button" disabled>发送图片</button>
+      <p id="imgHint" class="hint"></p>
+    </section>
+
+    <section class="card">
+      <div class="history-head">
+        <label>历史记录</label>
+        <button id="clearHistory" type="button" class="btn-link">清空历史</button>
+      </div>
+      <ul id="historyList" class="history-list"></ul>
+      <p id="historyEmpty" class="hint">暂无发送记录，发送后会出现在这里</p>
+    </section>
+
+    <p id="toast" class="toast" hidden></p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
