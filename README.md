@@ -2,6 +2,12 @@
 
 同一 WiFi 下，手机浏览器把文字/图片发到 Windows 电脑：文字自动粘贴到当前光标处，图片保存并写入剪贴板。
 
+## 界面预览
+
+| 电脑端 | 手机端 |
+|:---:|:---:|
+| ![电脑端：扫码连接与历史](docs/screenshots/desktop.png) | ![手机端：发送文字与图片](docs/screenshots/mobile.png) |
+
 ## 环境
 
 - Windows 10/11
